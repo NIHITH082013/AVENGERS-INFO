@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Avengers Info: Members, Films, History</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef1f6; --surface:#ffffff; --ink:#101828; --muted:#4a5568;
+  --red:#c8102e; --blue:#1f3a93; --gold:#b97f0a; --line:#c9d1df;
+  --head:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;
+  --body:"Source Serif 4",Georgia,serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1524;--surface:#18203a;--ink:#e8ecf5;--muted:#a3adc4;--red:#ff4d63;--blue:#8ea6ff;--gold:#f0b94a;--line:#2d3858;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0f1524;--surface:#18203a;--ink:#e8ecf5;--muted:#a3adc4;--red:#ff4d63;--blue:#8ea6ff;--gold:#f0b94a;--line:#2d3858;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 var(--body)}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.hero{padding:56px 0 40px;border-bottom:6px solid var(--red)}
+h1{font:900 clamp(64px,14vw,150px)/.85 var(--head);letter-spacing:.01em;margin:0 0 20px;text-transform:uppercase}
+h1 span{display:block;color:var(--blue)}
+.hero p{max-width:60ch;color:var(--muted);margin:0}
+nav{display:flex;gap:20px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--line);font:700 18px var(--head);letter-spacing:.06em}
+nav a{text-decoration:none;color:var(--ink)} nav a:hover{color:var(--red)}
+section{padding:48px 0 8px}
+h2{font:900 clamp(34px,6vw,56px)/1 var(--head);margin:0 0 8px;color:var(--blue)}
+.lede{color:var(--muted);max-width:62ch;margin:0 0 24px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.filters button{font:700 17px var(--head);letter-spacing:.05em;padding:8px 16px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;border-radius:999px}
+.filters button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--blue);padding:0;text-align:left}
+.card.early{border-left-color:var(--red)}
+.card button{all:unset;display:block;width:100%;padding:16px 18px;cursor:pointer;box-sizing:border-box}
+.card button:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.card h3{font:900 30px/1 var(--head);margin:0 0 2px}
+.card .real{color:var(--muted);font-size:15px;margin:0}
+.card .more{display:none;margin-top:12px;font-size:16px;line-height:1.55}
+.card[data-open="true"] .more{display:block}
+.card .more b{font-weight:600}
+.timeline{list-style:none;margin:0;padding:0;border-left:4px solid var(--red)}
+.timeline li{padding:0 0 22px 22px;position:relative}
+.timeline li::before{content:"";position:absolute;left:-11px;top:8px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:4px solid var(--blue)}
+.timeline .yr{font:900 28px var(--head);color:var(--red)}
+.timeline h3{font:900 26px var(--head);margin:0}
+.timeline p{margin:2px 0 0;color:var(--muted);font-size:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.facts div{background:var(--surface);border:1px solid var(--line);padding:16px 18px}
+.facts h3{font:900 24px var(--head);margin:0 0 4px;color:var(--gold)}
+.facts p{margin:0;font-size:16px}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:16px;background:var(--surface)}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{font:700 18px var(--head);letter-spacing:.05em}
+footer{margin-top:56px;padding:24px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <h1>Avengers <span>Field Guide</span></h1>
+  <p>Earth’s mightiest heroes, explained: who’s on the team, where they first appeared, and how the story unfolded from the comics to the films.</p>
+</header>
+<nav aria-label="Sections"><a href="#team">Team</a><a href="#films">Films</a><a href="#history">History</a><a href="#facts">Quick facts</a></nav>
+
+<section id="team">
+  <h2>The team</h2>
+  <p class="lede">Select a hero to see their role, abilities and first film appearance. Details follow the Marvel Cinematic Universe.</p>
+  <div class="filters" role="group" aria-label="Filter heroes">
+    <button aria-pressed="true" data-f="all">All</button>
+    <button aria-pressed="false" data-f="early">2012 team</button>
+    <button aria-pressed="false" data-f="later">Joined later</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="films">
+  <h2>The Avengers films</h2>
+  <p class="lede">Four team-up films, each one a bigger crossover than the last.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Film</th><th>Year</th><th>Main threat</th><th>Directors</th></tr></thead>
+    <tbody>
+      <tr><td>The Avengers</td><td>2012</td><td>Loki and the Chitauri</td><td>Joss Whedon</td></tr>
+      <tr><td>Avengers: Age of Ultron</td><td>2015</td><td>Ultron</td><td>Joss Whedon</td></tr>
+      <tr><td>Avengers: Infinity War</td><td>2018</td><td>Thanos</td><td>Anthony and Joe Russo</td></tr>
+      <tr><td>Avengers: Endgame</td><td>2019</td><td>Thanos</td><td>Anthony and Joe Russo</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="history">
+  <h2>How it began</h2>
+  <p class="lede">From a 1963 comic to the highest-grossing film franchise runs.</p>
+  <ol class="timeline">
+    <li><div class="yr">1963</div><h3>The Avengers #1</h3><p>Stan Lee and Jack Kirby launch the team in comics. The original lineup is Iron Man, Thor, Hulk, Ant-Man and the Wasp.</p></li>
+    <li><div class="yr">1964</div><h3>Captain America joins</h3><p>Found frozen in ice, Steve Rogers becomes a core member in issue #4.</p></li>
+    <li><div class="yr">2008</div><h3>Iron Man opens the MCU</h3><p>A post-credits scene teases an “Avengers Initiative.”</p></li>
+    <li><div class="yr">2012</div><h3>The team assembles on screen</h3><p>The Avengers brings Iron Man, Captain America, Thor, Hulk, Black Widow and Hawkeye together.</p></li>
+    <li><div class="yr">2019</div><h3>Endgame closes the Infinity Saga</h3><p>The film wraps the story begun with Iron Man eleven years earlier.</p></li>
+  </ol>
+</section>
+
+<section id="facts">
+  <h2>Quick facts</h2>
+  <div class="facts">
+    <div><h3>Home base</h3><p>The team has used Stark Tower, the Avengers Compound in upstate New York, and Avengers Tower in the comics.</p></div>
+    <div><h3>Infinity
