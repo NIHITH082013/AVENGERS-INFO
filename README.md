@@ -1,145 +1,187 @@
-# 🦸 AVENGERS-INFO
+Avengers Info
 
-### The Ultimate Beginner-Friendly Avengers Information Website
+This site allows Marvel and Avengers fans to research and analyse the superheroes, their powers and Avengers group.
 
-Welcome to **AVENGERS-INFO**! This website is created for Marvel and Avengers fans who want to explore the heroes, learn about their stories, discover their abilities, and understand the Avengers team.
-
-This project is designed to make learning about superheroes simple, interesting, and enjoyable.
+I have constructed this project so that people can easily and enjoyably, research superheroes.
 
 ---
 
-## 🌟 About the Project
+Project Details
 
-AVENGERS-INFO is an informational website dedicated to the Avengers and their universe. It provides an introduction to some of the most famous superheroes, their backgrounds, abilities, teams, and adventures.
+AVENGERS-INFO is an information website which showcases and analyses the Avengers and related Marvel universe. It highlights some of the best known superheroes and includes details relating to them such as their history, powers and the groups and missions they are involved in.
 
-The goal of this project is to create a simple, beginner-friendly website that presents superhero information in an enjoyable way.
-
----
-
-## 🎯 Project Goals
-
-- Create an informative Avengers website.
-- Help beginners discover Marvel superheroes.
-- Organize superhero information in an easy-to-understand format.
-- Build a website using HTML and web development skills.
-- Create a clean and user-friendly experience.
-- Improve my coding and problem-solving skills.
+This project aims to produce a basic but fun to use, information website relating to superheroes.
 
 ---
 
-## 🦸 About the Avengers
+Objectives
 
-The Avengers are a team of superheroes who come together to protect the world from dangerous threats.
+To construct an Avengers information website.
 
-The team includes heroes with different abilities, personalities, backgrounds, and technologies. Together, they work as a team to overcome challenges that no single hero could face alone.
+To assist novices in researching Marvel superheroes.
 
-Some famous Avengers include:
+To present information in an easy to digest manner.
 
-- Iron Man
-- Captain America
-- Thor
-- Hulk
-- Black Widow
-- Hawkeye
-- Spider-Man
-- Doctor Strange
+To utilise HTML and web development knowledge in order to construct the website.
+
+To produce an aesthetically pleasing and easy to use website.
+
+To further develop my coding and analytical skills.
 
 ---
 
-## ✨ Features
+Avengers
 
-- 📚 Avengers information
-- 🦸 Superhero introductions
-- 🌎 Information about the Marvel universe
-- 💻 Simple and beginner-friendly website
-- 🌐 Website accessible through a browser
-- 📱 Designed to provide an enjoyable browsing experience
-- 📖 Project documentation through this README
+The Avengers are a group of superheroes, who unite to defend our world from harmful entities.
+
+The members possess various powers, characters and histories and co-operate together to successfully combat issues which cannot be addressed by a single superhero.
+
+Popular Avengers are:
+
+Iron Man
+
+Captain America
+
+Thor
+
+Hulk
+
+Black Widow
+
+Hawkeye
+
+Spider-Man
+
+Doctor Strange
 
 ---
 
-## 🛠️ Technologies Used
+Features
 
-This project uses web development technologies:
+Information regarding the Avengers.
 
-- **HTML5** — Website structure
-- **CSS3** — Styling and visual design
-- **JavaScript** — Interactive features (where implemented)
+Information about superheroes.
+
+Information concerning the Marvel universe.
+
+A basic, novice orientated website.
+
+Browser access.
+
+An entertaining website.
+
+Documentation for the project contained within this README.
 
 ---
 
-## 📂 Project Structure
+Technologies
+
+Web development tools including:
+
+HTML5 – for structuring the website.
+
+CSS3 – for the web page design.
+
+JavaScript – for interactive components (where applicable).
+
+---
+
+Project Organisation
 
 ```text
+
 AVENGERS-INFO/
+
 │
+
 ├── index.html
+
 ├── README.md
+
 │
+
 └── Other website files
+
 ```
 
 ---
 
-## 🚀 How to Visit the Website
+Accessing the Website
 
-You can visit the live website here:
+The live version of the website can be accessed via the following link:
 
 🔗 https://nihith082013.github.io/AVENGERS-INFO/
 
 ---
 
-## 💻 How to Run the Project Locally
+Locally Accessing the Project
 
-1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code.
-3. Locate `index.html`.
-4. Open it in a browser or use the Live Server extension.
-5. Explore the website.
+1. Clone or download this repository.
 
----
+2. Open the relevant folder in Visual Studio Code.
 
-## 📖 What I Learned
+3. Identify the ‘index.html’ document.
 
-While creating this project, I worked on:
+4. Open this in a browser or using the Live Server extension.
 
-- Building websites using HTML.
-- Organizing website content.
-- Creating and managing project files.
-- Publishing a website using GitHub Pages.
-- Using GitHub repositories.
-- Writing project documentation.
-- Improving my creativity and coding skills.
-- Understanding how websites are deployed online.
+5. Browse around the website.
 
 ---
 
-## 🔮 Future Improvements
+What I learnt
 
-I hope to improve this project in the future by adding:
+I enhanced my knowledge in a number of areas whilst producing this project. These included:
 
-- More superhero information.
-- Additional pages for individual heroes.
-- Improved visual design.
-- Interactive features.
-- Better navigation.
-- More detailed superhero biographies.
-- More information about Avengers movies and teams.
+Constructing websites using HTML.
+
+Producing well structured information.
+
+Producing and organising files.
+
+Deploying websites on GitHub Pages.
+
+Utilising GitHub repositories.
+
+Documenting projects.
+
+Furthering my creative and coding knowledge.
+
+Analysing how websites are deployed online.
 
 ---
 
-## 👨‍💻 Developer
+Future Enhancements
 
-Created by **NIHITH082013**
+In the future, I would like to further develop this project and add:
 
-This project represents my learning, creativity, hard work, and interest in web development and the Avengers universe.
+Further superhero related information.
+
+Dedicated web pages for specific superheroes.
+
+Enhanced design.
+
+Interactive elements.
+
+Refined navigation.
+
+More in-depth superhero information.
+
+Extra information relating to both Avengers films and groups.
 
 ---
 
-## 🙌 Thank You
+Developer
 
-Thank you for visiting **AVENGERS-INFO**!
+NIHITH082013
 
-I hope this website helps beginners and Avengers fans explore and enjoy the superhero universe.
+This project has been developed in order to showcase my knowledge, creativity and effort. It also demonstrates my passion for web development and the Avengers universe.
 
-⭐ If you like the project, feel free to explore the website!
+---
+
+Thank you
+
+Thanks for viewing this AVENGERS-INFO website!
+
+I hope this site enables novices and Avengers fans to investigate and appreciate the superhero world.
+
+Should you enjoy this project then please feel free to browse my website. ⭐
